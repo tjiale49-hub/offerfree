@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 10:49",
+  "updatedAt": "2026-12-03 15:37",
   "timezone": "Asia/Shanghai",
   "total": 5000,
   "items": [
@@ -2805,7 +2805,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-03"
     },
     {
       "company": "苏州药明康德新药开发有限公司",
@@ -3237,7 +3237,7 @@
       "industry": "教育",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-03"
     },
     {
       "company": "杭州图云机器人有限公司",
@@ -5701,7 +5701,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-03"
     },
     {
       "company": "福建高芬教育科技有限公司",
@@ -20805,7 +20805,7 @@
       "industry": "金融",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-03"
     },
     {
       "company": "云南利鲁环境建设有限公司",
@@ -30760,54 +30760,6 @@
       "discoveredAt": "2026-10-08"
     },
     {
-      "company": "东莞润信弹性织物有限公司",
-      "title": "纺织品染色工程师",
-      "city": "广东",
-      "salary": "6.5-8K",
-      "degree": "专科及以上",
-      "date": "2026-09-28",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/55N9vFee41u2dCRGWiV7Y1/detail.html",
-      "description": "上市公司 · 1000-4999人 · 纺织工程、高分子材料、材料与化学、轻化工程",
-      "industry": "化工医药",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-10-01"
-    },
-    {
-      "company": "东莞润信弹性织物有限公司",
-      "title": "机面调校技术员",
-      "city": "广东",
-      "salary": "5-5.5K",
-      "degree": "专科及以上",
-      "date": "2026-09-28",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/Swz2tbGf7L92nbGU9puPLh/detail.html",
-      "description": "上市公司 · 1000-4999人 · 纺织工程、非织造、现代纺织技术、针织技术与工艺",
-      "industry": "制造业",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-10-01"
-    },
-    {
-      "company": "东莞润信弹性织物有限公司",
-      "title": "机台维修技术员",
-      "city": "广东",
-      "salary": "5-7K",
-      "degree": "专科及以上",
-      "date": "2026-09-28",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/Cu9H7QBZZ8JnTLrexn48ms/detail.html",
-      "description": "上市公司 · 1000-4999人 · 纺织工程、非织造、现代纺织技术、针织技术与工艺、机电一体化、机械设备及其自动化",
-      "industry": "制造业",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-10-01"
-    },
-    {
       "company": "墨江县昌益矿业有限责任公司",
       "title": "地质技术员",
       "city": "云南",
@@ -35043,22 +34995,6 @@
       "url": "https://job.ncss.cn/student/jobs/WCRQAbGXr2RcJdMtQmbLXu/detail.html",
       "description": "民营企业 · 100-499人 · 酒店管理 旅游管理 航空 高铁乘务 烹饪专业",
       "industry": "其他",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-09-22"
-    },
-    {
-      "company": "杭州捷英体育培训有限公司",
-      "title": "篮球老师",
-      "city": "浙江",
-      "salary": "6-8K",
-      "degree": "不限",
-      "date": "2026-09-21",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/QVYfyamADxaCd1iJHpqKmc/detail.html",
-      "description": "民营企业 · 50-99人 · 体育教育 社会体育 休闲体育",
-      "industry": "教育",
       "type": "校招",
       "nature": "其他",
       "discoveredAt": "2026-09-22"
@@ -45987,38 +45923,6 @@
       "url": "https://job.ncss.cn/student/jobs/XAAUnWNJ7oFSATvmbVwpFG/detail.html",
       "description": "民营企业 · 500-999人 · 视觉传达设计 环境艺术设计 广告艺术设计 广告设计与制作 会展策道交通划与设计 城市轨运营管理 城市轨道交通工程技术 建筑工程技术 市政工程技术 园林工程技术 机电一体化 电气自动化 工程管理 物业管理 交通运输 交通运营服务空间导视设计",
       "industry": "互联网",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-09-09"
-    },
-    {
-      "company": "浙江日井泵业股份有限公司",
-      "title": "技术员（结构/工艺/电机/水力）",
-      "city": "浙江",
-      "salary": "4.5-8K",
-      "degree": "本科及以上",
-      "date": "2026-09-08",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/KeCpWd31pTqcyupvLw7Ydi/detail.html",
-      "description": "股份制企业 · 100-499人 · 工科类",
-      "industry": "制造业",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-09-09"
-    },
-    {
-      "company": "浙江日井泵业股份有限公司",
-      "title": "业务员（外贸）",
-      "city": "浙江",
-      "salary": "5-10K",
-      "degree": "本科及以上",
-      "date": "2026-09-08",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/T9YA4UwgqCMPNggA4JyGJ/detail.html",
-      "description": "股份制企业 · 100-499人 · 英语 俄语 阿拉伯语 国贸类 工科类",
-      "industry": "其他",
       "type": "校招",
       "nature": "其他",
       "discoveredAt": "2026-09-09"
@@ -79912,36 +79816,132 @@
       "discoveredAt": "2026-09-07"
     },
     {
-      "company": "未来科讯信息技术（北京）有限公司",
-      "title": "新媒体运营",
-      "city": "北京",
-      "salary": "4-8K",
-      "degree": "专科及以上",
-      "date": "10:13",
+      "company": "杭州捷英体育培训有限公司",
+      "title": "篮球老师",
+      "city": "浙江",
+      "salary": "6-8K",
+      "degree": "不限",
+      "date": "11:02",
       "deadline": "以原文为准",
       "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/CUMssQpfY5kz4bxvSKj4uC/detail.html",
-      "description": "民营企业 · 1-49人 · 国际贸易 新闻传播 数字媒体",
-      "industry": "互联网",
+      "url": "https://job.ncss.cn/student/jobs/QVYfyamADxaCd1iJHpqKmc/detail.html",
+      "description": "其他 · 50-99人 · 体育教育 社会体育 休闲体育",
+      "industry": "教育",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-03"
     },
     {
-      "company": "北京高博中进信息技术有限公司",
-      "title": "武汉生物工程学院2026年博士教师招聘简章",
-      "city": "湖北",
-      "salary": "10-30K",
-      "degree": "博士及以上",
-      "date": "10:12",
+      "company": "杭州捷英体育培训有限公司",
+      "title": "小学体育教师",
+      "city": "浙江",
+      "salary": "6-8K",
+      "degree": "本科及以上",
+      "date": "11:02",
       "deadline": "以原文为准",
       "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/7bv8eJDTfxYgvJSSC7PceF/detail.html",
-      "description": "民营企业 · 1-49人 · 不限",
+      "url": "https://job.ncss.cn/student/jobs/5KjwZHjXLAt2FdDRNWviB7/detail.html",
+      "description": "其他 · 50-99人 · 体育教育 休闲体育",
+      "industry": "教育",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2026-12-03"
+    },
+    {
+      "company": "杭州捷英体育培训有限公司",
+      "title": "中考体育老师",
+      "city": "浙江",
+      "salary": "6-8K",
+      "degree": "本科及以上",
+      "date": "11:02",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/8KDGCBByhbXcXAvQzDKCgQ/detail.html",
+      "description": "其他 · 50-99人 · 体育教育 社会体育 休闲体育",
+      "industry": "教育",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2026-12-03"
+    },
+    {
+      "company": "杭州捷英体育培训有限公司",
+      "title": "中考体能老师",
+      "city": "浙江",
+      "salary": "8-10K",
+      "degree": "本科及以上",
+      "date": "11:02",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/9gJRbwmCnpTkuYgwB9MBGu/detail.html",
+      "description": "其他 · 50-99人 · 体育教育 休闲体育 社会体育指导",
+      "industry": "教育",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2026-12-03"
+    },
+    {
+      "company": "顺毅南通化工有限公司",
+      "title": "生产管理储备",
+      "city": "江苏",
+      "salary": "6-10K",
+      "degree": "专科及以上",
+      "date": "10:32",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/HGk8KDDf9aeRVMQeqMuy1S/detail.html",
+      "description": "股份制企业 · 100-499人 · 应用化工技术，精细化工，化工装备技术，应用化学，化学工程工艺等化工类专业",
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-02"
+      "discoveredAt": "2026-12-03"
+    },
+    {
+      "company": "浙江日井泵业股份有限公司",
+      "title": "技术员（结构/工艺/电机/水力）",
+      "city": "浙江",
+      "salary": "4.5-8K",
+      "degree": "本科及以上",
+      "date": "10:21",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/KeCpWd31pTqcyupvLw7Ydi/detail.html",
+      "description": "股份制企业 · 100-499人 · 工科类",
+      "industry": "制造业",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2026-12-03"
+    },
+    {
+      "company": "浙江日井泵业股份有限公司",
+      "title": "业务员（外贸）",
+      "city": "浙江",
+      "salary": "5-10K",
+      "degree": "本科及以上",
+      "date": "10:21",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/T9YA4UwgqCMPNggA4JyGJ/detail.html",
+      "description": "股份制企业 · 100-499人 · 英语 俄语 阿拉伯语 国贸类 工科类",
+      "industry": "其他",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2026-12-03"
+    },
+    {
+      "company": "浙江日井泵业股份有限公司",
+      "title": "储备干部（售后工程师）",
+      "city": "浙江",
+      "salary": "4.8-8K",
+      "degree": "本科及以上",
+      "date": "10:21",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/PmczTFNeGDKYQyo3t4v17C/detail.html",
+      "description": "股份制企业 · 100-499人 · 工科类",
+      "industry": "其他",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2026-12-03"
     }
   ],
   "sourceStatus": [
@@ -79949,21 +79949,21 @@
       "source": "24365国家大学生就业服务平台",
       "status": "updated",
       "count": 50,
-      "checkedAt": "2026-12-02 10:49",
+      "checkedAt": "2026-12-03 15:37",
       "reachable": true
     },
     {
       "source": "应届生求职网",
       "status": "retained",
       "count": 246,
-      "checkedAt": "2026-12-02 10:49",
+      "checkedAt": "2026-12-03 15:37",
       "reachable": true
     },
     {
       "source": "中智招聘网",
       "status": "retained",
       "count": 6,
-      "checkedAt": "2026-12-02 10:49",
+      "checkedAt": "2026-12-03 15:37",
       "reachable": true
     }
   ]
