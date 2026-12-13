@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 12:34",
+  "updatedAt": "2026-12-14 05:49",
   "timezone": "Asia/Shanghai",
   "total": 5000,
   "items": [
@@ -40,6 +40,54 @@
       "discoveredAt": "2026-07-13"
     },
     {
+      "company": "深圳市奥乐森玩具有限公司",
+      "title": "技术储备干部（实习生）",
+      "city": "广东",
+      "salary": "6-7.5K",
+      "degree": "专科及以上",
+      "date": "2026-12-13",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/8mCMgshx2ePPRJSjiKy77n/detail.html",
+      "description": "民营企业 · 50-99人",
+      "industry": "其他",
+      "type": "实习",
+      "nature": "其他",
+      "discoveredAt": "2026-12-14"
+    },
+    {
+      "company": "深圳市奥乐森玩具有限公司",
+      "title": "助理工程师（实习生）",
+      "city": "广东",
+      "salary": "6-7.5K",
+      "degree": "专科及以上",
+      "date": "2026-12-13",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/8bUsCiQBw59QUtc7VUh8Ug/detail.html",
+      "description": "民营企业 · 50-99人",
+      "industry": "其他",
+      "type": "实习",
+      "nature": "其他",
+      "discoveredAt": "2026-12-14"
+    },
+    {
+      "company": "深圳市奥乐森玩具有限公司",
+      "title": "技术制程操作岗实习生",
+      "city": "广东",
+      "salary": "6-7.5K",
+      "degree": "专科及以上",
+      "date": "2026-12-13",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/NKqj2pG9YZE2uTuN7ymBy1/detail.html",
+      "description": "民营企业 · 50-99人",
+      "industry": "其他",
+      "type": "实习",
+      "nature": "其他",
+      "discoveredAt": "2026-12-14"
+    },
+    {
       "company": "深圳市肯綮科技有限公司",
       "title": "新媒体运营实习生",
       "city": "广东",
@@ -53,7 +101,7 @@
       "industry": "互联网",
       "type": "实习",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "深圳市肯綮科技有限公司",
@@ -69,7 +117,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "深圳川合电力科技有限公司",
@@ -85,7 +133,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "深圳川合电力科技有限公司",
@@ -101,7 +149,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "中铁贵州工程有限公司",
@@ -117,7 +165,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "中铁贵州工程有限公司",
@@ -133,7 +181,7 @@
       "industry": "建筑地产",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "深圳川合电力科技有限公司",
@@ -149,7 +197,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "苏州崇越工程有限公司",
@@ -165,7 +213,7 @@
       "industry": "建筑地产",
       "type": "校招",
       "nature": "外企",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "苏州崇越工程有限公司",
@@ -181,7 +229,7 @@
       "industry": "建筑地产",
       "type": "校招",
       "nature": "外企",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "苏州崇越工程有限公司",
@@ -197,7 +245,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "外企",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "苏州崇越工程有限公司",
@@ -213,7 +261,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "外企",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "广东孔雀创客技术研究有限公司",
@@ -229,7 +277,7 @@
       "industry": "互联网",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "苏州吴宫大酒店有限公司苏州吴宫泛太平洋酒店",
@@ -261,7 +309,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "北京光润通科技发展有限公司",
@@ -277,7 +325,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "北京光润通科技发展有限公司",
@@ -293,7 +341,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "北京光润通科技发展有限公司",
@@ -309,7 +357,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "北京光润通科技发展有限公司",
@@ -325,7 +373,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "铁联城客运服务（北京）有限公司",
@@ -341,7 +389,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "青岛博嘉户外用品有限公司",
@@ -357,7 +405,7 @@
       "industry": "互联网",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "成都市武侯区春蕾教育培训学校",
@@ -373,7 +421,7 @@
       "industry": "教育",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "湖北万方国际经贸合作有限公司武汉分公司",
@@ -389,7 +437,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "重庆允公光电科技有限公司",
@@ -405,7 +453,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "上海贝业新兄弟供应链管理有限公司",
@@ -421,7 +469,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "浙江富钢集团有限公司",
@@ -437,7 +485,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "浙江富钢集团有限公司",
@@ -453,7 +501,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "中溶新能源（可克达拉）有限公司",
@@ -469,7 +517,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "中溶新能源（可克达拉）有限公司",
@@ -485,7 +533,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "中溶新能源（可克达拉）有限公司",
@@ -501,7 +549,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "中溶新能源（可克达拉）有限公司",
@@ -517,7 +565,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "中溶新能源（可克达拉）有限公司",
@@ -533,7 +581,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "中溶新能源（可克达拉）有限公司",
@@ -549,7 +597,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "上海西汇酒店管理有限公司",
@@ -565,7 +613,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "上海西汇酒店管理有限公司",
@@ -581,7 +629,7 @@
       "industry": "教育",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "北京黑天鹅餐饮管理有限公司亮马桥店",
@@ -597,7 +645,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "潍坊绿霸化工有限公司",
@@ -613,7 +661,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "潍坊绿霸化工有限公司",
@@ -629,7 +677,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "潍坊绿霸化工有限公司",
@@ -645,7 +693,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "潍坊绿霸化工有限公司",
@@ -661,7 +709,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "潍坊绿霸化工有限公司",
@@ -677,7 +725,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "潍坊绿霸化工有限公司",
@@ -693,7 +741,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "湖北万方国际经贸合作有限公司武汉分公司",
@@ -709,7 +757,7 @@
       "industry": "互联网",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "北京思元致远管理咨询有限公司",
@@ -725,7 +773,7 @@
       "industry": "金融",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "深圳市肯綮科技有限公司",
@@ -741,7 +789,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "济南市天桥区乐博幼儿园",
@@ -6773,7 +6821,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "苏州药明康德新药开发有限公司",
@@ -7205,7 +7253,7 @@
       "industry": "教育",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "杭州图云机器人有限公司",
@@ -9669,7 +9717,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "福建高芬教育科技有限公司",
@@ -24757,7 +24805,7 @@
       "industry": "金融",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-13"
+      "discoveredAt": "2026-12-14"
     },
     {
       "company": "云南利鲁环境建设有限公司",
@@ -79894,54 +79942,6 @@
       "type": "校招",
       "nature": "其他",
       "discoveredAt": "2026-07-14"
-    },
-    {
-      "company": "黄岛区万立宝机械中心",
-      "title": "机械零件总装 装配操作员",
-      "city": "山东",
-      "salary": "6-8K",
-      "degree": "专科及以上",
-      "date": "2026-07-13",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/G3QsMXshwT95BNHTpKQFBW/detail.html",
-      "description": "其他 · 100-499人 · 工科 理工类 机电一体化 机械 模具 数控 车床 冲压 制冷 机器人 电气自动化 车辆 新能源 材料",
-      "industry": "化工医药",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-07-14"
-    },
-    {
-      "company": "浙江欣业医疗器械有限公司",
-      "title": "医疗器械企业综合管理",
-      "city": "浙江",
-      "salary": "4-9K",
-      "degree": "本科及以上",
-      "date": "2026-07-13",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/BBgZqsiphquXiMxMahdZc2/detail.html",
-      "description": "民营企业 · 1-49人 · 医疗器械专业",
-      "industry": "其他",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-07-14"
-    },
-    {
-      "company": "深圳市高通电子有限公司",
-      "title": "英语 商务英语 英语教育 翻译 旅游英语 应用英语 外国语言文学 市场营销 电子商务 经济学 企业管理学 会计学 小语种专业",
-      "city": "广东",
-      "salary": "8-30K",
-      "degree": "本科及以上",
-      "date": "2026-07-13",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/PBFaPznmQo6agyuU2hh93J/detail.html",
-      "description": "民营企业 · 100-499人 · 英语 商务英语 翻译 英语语言文学 教育英语 科技英语 德语 西班牙语 葡萄牙语 俄语 法语 市场营销 电子商务 经济学 企业管理学 会计学",
-      "industry": "教育",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-07-14"
     }
   ],
   "sourceStatus": [
@@ -79949,21 +79949,21 @@
       "source": "24365国家大学生就业服务平台",
       "status": "updated",
       "count": 50,
-      "checkedAt": "2026-12-13 12:34",
+      "checkedAt": "2026-12-14 05:49",
       "reachable": true
     },
     {
       "source": "应届生求职网",
       "status": "retained",
       "count": 247,
-      "checkedAt": "2026-12-13 12:34",
+      "checkedAt": "2026-12-14 05:49",
       "reachable": true
     },
     {
       "source": "中智招聘网",
       "status": "retained",
       "count": 6,
-      "checkedAt": "2026-12-13 12:34",
+      "checkedAt": "2026-12-14 05:49",
       "reachable": true
     }
   ]
