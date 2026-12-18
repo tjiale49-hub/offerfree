@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 13:31",
+  "updatedAt": "2026-12-18 20:55",
   "timezone": "Asia/Shanghai",
   "total": 5000,
   "items": [
@@ -725,7 +725,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-17"
+      "discoveredAt": "2026-12-18"
     },
     {
       "company": "湖北奥米德机器人有限公司",
@@ -741,7 +741,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-17"
+      "discoveredAt": "2026-12-18"
     },
     {
       "company": "湖北奥米德机器人有限公司",
@@ -757,7 +757,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2026-12-17"
+      "discoveredAt": "2026-12-18"
     },
     {
       "company": "湖北奥米德机器人有限公司",
@@ -79949,21 +79949,21 @@
       "source": "24365国家大学生就业服务平台",
       "status": "updated",
       "count": 50,
-      "checkedAt": "2026-12-18 13:31",
+      "checkedAt": "2026-12-18 20:55",
       "reachable": true
     },
     {
       "source": "应届生求职网",
       "status": "retained",
       "count": 247,
-      "checkedAt": "2026-12-18 13:31",
+      "checkedAt": "2026-12-18 20:55",
       "reachable": true
     },
     {
       "source": "中智招聘网",
       "status": "retained",
       "count": 6,
-      "checkedAt": "2026-12-18 13:31",
+      "checkedAt": "2026-12-18 20:55",
       "reachable": true
     }
   ]
