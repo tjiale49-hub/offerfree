@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 06:23",
+  "updatedAt": "2026-12-28 14:49",
   "timezone": "Asia/Shanghai",
   "total": 5000,
   "items": [
@@ -47160,22 +47160,6 @@
       "discoveredAt": "2026-09-16"
     },
     {
-      "company": "上海元哲信息咨询有限公司",
-      "title": "数据分析实习生",
-      "city": "上海",
-      "salary": "2-5K",
-      "degree": "本科及以上",
-      "date": "2026-09-15",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/Vzr2s2r1MDQ5fXs1YcRJJu/detail.html",
-      "description": "民营企业 · 1-49人 · 经济学 统计学 商科 计算机 数学市场营销 其他",
-      "industry": "互联网",
-      "type": "实习",
-      "nature": "其他",
-      "discoveredAt": "2026-09-16"
-    },
-    {
       "company": "江西永兴特钢新能源科技有限公司",
       "title": "设备技术员",
       "city": "江西",
@@ -79942,6 +79926,22 @@
       "type": "校招",
       "nature": "其他",
       "discoveredAt": "2026-07-20"
+    },
+    {
+      "company": "广州信实翻译服务有限公司",
+      "title": "广式粤英混说音频采集项目",
+      "city": "全国",
+      "salary": "3-5K",
+      "degree": "本科及以上",
+      "date": "10:08",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/MCpe5RJW3WgqAhe1ptsBi9/detail.html",
+      "description": "民营企业 · 1-49人",
+      "industry": "其他",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2026-12-28"
     }
   ],
   "sourceStatus": [
@@ -79949,21 +79949,21 @@
       "source": "24365国家大学生就业服务平台",
       "status": "updated",
       "count": 50,
-      "checkedAt": "2026-12-28 06:23",
+      "checkedAt": "2026-12-28 14:49",
       "reachable": true
     },
     {
       "source": "应届生求职网",
       "status": "updated",
       "count": 3,
-      "checkedAt": "2026-12-28 06:23",
+      "checkedAt": "2026-12-28 14:49",
       "reachable": true
     },
     {
       "source": "中智招聘网",
       "status": "retained",
       "count": 6,
-      "checkedAt": "2026-12-28 06:23",
+      "checkedAt": "2026-12-28 14:49",
       "reachable": true
     }
   ]
