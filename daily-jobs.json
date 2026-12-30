@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 04:03",
+  "updatedAt": "2026-12-30 14:41",
   "timezone": "Asia/Shanghai",
   "total": 5000,
   "items": [
@@ -24594,22 +24594,6 @@
       "source": "24365国家大学生就业服务平台",
       "url": "https://job.ncss.cn/student/jobs/AbnxHwYyxffkDgyUGcSWJC/detail.html",
       "description": "民营企业 · 50-99人",
-      "industry": "其他",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-11-02"
-    },
-    {
-      "company": "济南惠达通利消防设备有限公司",
-      "title": "项目经理助理",
-      "city": "山东",
-      "salary": "4-6K",
-      "degree": "专科及以上",
-      "date": "2026-10-30",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/ALEyjJr6sNMa4kY4X1Yz1N/detail.html",
-      "description": "民营企业 · 1-49人 · 工程管理 建材 施工管理",
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
@@ -79942,6 +79926,22 @@
       "type": "校招",
       "nature": "其他",
       "discoveredAt": "2026-07-21"
+    },
+    {
+      "company": "塑连网络科技江苏有限公司",
+      "title": "媒体编辑（阿拉伯语）",
+      "city": "江苏",
+      "salary": "10-30K",
+      "degree": "本科及以上",
+      "date": "12:49",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/8yiA59B1QRvBfBMAwGV27i/detail.html",
+      "description": "民营企业 · 1-49人 · 阿拉伯语；英语；机械；电气；高分子材料",
+      "industry": "化工医药",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2026-12-30"
     }
   ],
   "sourceStatus": [
@@ -79949,21 +79949,21 @@
       "source": "24365国家大学生就业服务平台",
       "status": "updated",
       "count": 50,
-      "checkedAt": "2026-12-30 04:03",
+      "checkedAt": "2026-12-30 14:41",
       "reachable": true
     },
     {
       "source": "应届生求职网",
       "status": "retained",
       "count": 247,
-      "checkedAt": "2026-12-30 04:03",
-      "reachable": false
+      "checkedAt": "2026-12-30 14:41",
+      "reachable": true
     },
     {
       "source": "中智招聘网",
       "status": "retained",
       "count": 6,
-      "checkedAt": "2026-12-30 04:03",
+      "checkedAt": "2026-12-30 14:41",
       "reachable": true
     }
   ]
