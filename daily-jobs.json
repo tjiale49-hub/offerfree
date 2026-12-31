@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 07:20",
+  "updatedAt": "2026-12-31 14:38",
   "timezone": "Asia/Shanghai",
   "total": 5000,
   "items": [
@@ -833,6 +833,22 @@
       "deadline": "以原文为准",
       "source": "24365国家大学生就业服务平台",
       "url": "https://job.ncss.cn/student/jobs/Hj9t1g8RcF9iURPsNDQtTw/detail.html",
+      "description": "民营企业 · 50-99人 · 工商管理 市场营销 电子商务 人力资源管理 网络营销与新媒体电商 新闻与传播 移动商务 工商企业管理",
+      "industry": "其他",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2026-12-31"
+    },
+    {
+      "company": "义乌市宁颉贸易有限公司",
+      "title": "跨境电商 操作员",
+      "city": "浙江",
+      "salary": "5-7K",
+      "degree": "专科及以上",
+      "date": "2026-12-30",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/6GBvPuYByS1zwNeJHtwyGP/detail.html",
       "description": "民营企业 · 50-99人 · 工商管理 市场营销 电子商务 人力资源管理 网络营销与新媒体电商 新闻与传播 移动商务 工商企业管理",
       "industry": "其他",
       "type": "校招",
@@ -79926,22 +79942,6 @@
       "type": "校招",
       "nature": "其他",
       "discoveredAt": "2026-07-22"
-    },
-    {
-      "company": "吉林省新天地超市连锁经营有限公司",
-      "title": "行政助理",
-      "city": "吉林",
-      "salary": "4-5K",
-      "degree": "本科及以上",
-      "date": "2026-07-21",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/EazpaPARPhfV3E5pxh9EhL/detail.html",
-      "description": "民营企业 · 1000-4999人 · 管理类 物流 市场营销 工商管理",
-      "industry": "其他",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-07-22"
     }
   ],
   "sourceStatus": [
@@ -79949,21 +79949,21 @@
       "source": "24365国家大学生就业服务平台",
       "status": "updated",
       "count": 50,
-      "checkedAt": "2026-12-31 07:20",
+      "checkedAt": "2026-12-31 14:38",
       "reachable": true
     },
     {
       "source": "应届生求职网",
-      "status": "updated",
-      "count": 4,
-      "checkedAt": "2026-12-31 07:20",
+      "status": "retained",
+      "count": 244,
+      "checkedAt": "2026-12-31 14:38",
       "reachable": true
     },
     {
       "source": "中智招聘网",
       "status": "retained",
       "count": 6,
-      "checkedAt": "2026-12-31 07:20",
+      "checkedAt": "2026-12-31 14:38",
       "reachable": true
     }
   ]
