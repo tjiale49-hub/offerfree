@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 15:05",
+  "updatedAt": "2027-01-02 03:56",
   "timezone": "Asia/Shanghai",
   "total": 5000,
   "items": [
@@ -45,7 +45,7 @@
       "city": "全国",
       "salary": "薪资面议",
       "degree": "不限",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "deadline": "以原文为准",
       "source": "应届生求职网",
       "url": "https://q.yingjiesheng.com/jobs/search/%E6%9C%BA%E6%A2%B0?industry=14",
@@ -53,7 +53,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "电子通信专场 专场好职火热招聘",
@@ -61,7 +61,7 @@
       "city": "全国",
       "salary": "薪资面议",
       "degree": "不限",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "deadline": "以原文为准",
       "source": "应届生求职网",
       "url": "https://q.yingjiesheng.com/jobs/search/%E9%80%9A%E4%BF%A1?industry=31,02",
@@ -69,7 +69,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "中信证券 2027校园招聘",
@@ -77,7 +77,7 @@
       "city": "全国",
       "salary": "薪资面议",
       "degree": "不限",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "deadline": "以原文为准",
       "source": "应届生求职网",
       "url": "https://q.yingjiesheng.com/thirdlink?url=https%3A%2F%2Fcareers.citics.com%2Fcampus%2Fbranch",
@@ -85,7 +85,7 @@
       "industry": "金融",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "国企招聘专场",
@@ -93,7 +93,7 @@
       "city": "全国",
       "salary": "薪资面议",
       "degree": "不限",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "deadline": "以原文为准",
       "source": "应届生求职网",
       "url": "https://q.yingjiesheng.com/jobs/search/%E5%9B%BD%E4%BC%81?keyword=%E5%9B%BD%E4%BC%81",
@@ -101,7 +101,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "开山控股集团股份有限公司",
@@ -117,7 +117,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "开山控股集团股份有限公司",
@@ -133,7 +133,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "开山控股集团股份有限公司",
@@ -149,7 +149,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "深圳市高通电子有限公司",
@@ -165,7 +165,7 @@
       "industry": "教育",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "浙江安诺芳胺化学品有限公司",
@@ -181,7 +181,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "浙江安诺芳胺化学品有限公司",
@@ -197,7 +197,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "广西北海玉柴马石油高级润滑油有限公司",
@@ -213,7 +213,7 @@
       "industry": "互联网",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "青山控股集团有限公司",
@@ -229,7 +229,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "烟台皓元生物医药科技有限公司",
@@ -245,7 +245,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "格力电器（郑州）有限公司",
@@ -261,7 +261,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "矽佳半导体科技（江苏）股份有限公司",
@@ -277,7 +277,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "矽佳半导体科技（江苏）股份有限公司",
@@ -293,7 +293,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "矽佳半导体科技（江苏）股份有限公司",
@@ -309,7 +309,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "中建一局华江建设有限公司",
@@ -325,7 +325,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "中建一局华江建设有限公司",
@@ -341,7 +341,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "中建一局华江建设有限公司",
@@ -357,7 +357,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "潍坊蚂蚁智图电子科技有限责任公司",
@@ -373,7 +373,7 @@
       "industry": "教育",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "潍坊蚂蚁智图电子科技有限责任公司",
@@ -389,7 +389,7 @@
       "industry": "教育",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "潍坊蚂蚁智图电子科技有限责任公司",
@@ -405,7 +405,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "杭州禧粤鱼捞餐饮管理有限公司",
@@ -421,7 +421,7 @@
       "industry": "建筑地产",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "上海铁大建设工程质量检测有限公司",
@@ -437,7 +437,7 @@
       "industry": "制造业",
       "type": "实习",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "北京我爱我家房地产经纪有限公司",
@@ -453,7 +453,7 @@
       "industry": "建筑地产",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "铁联城客运服务（北京）有限公司",
@@ -469,7 +469,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "厦门点触科技股份有限公司",
@@ -485,7 +485,7 @@
       "industry": "互联网",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "万凯新材料股份有限公司",
@@ -501,7 +501,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "重庆微液科技有限公司",
@@ -517,7 +517,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "重庆微液科技有限公司",
@@ -533,7 +533,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "甘肃武威蔬香门第商贸有限公司",
@@ -549,7 +549,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "上海韶屹生物科技有限公司",
@@ -565,7 +565,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "上海韶屹生物科技有限公司",
@@ -581,7 +581,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "上海韶屹生物科技有限公司",
@@ -597,7 +597,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "上海韶屹生物科技有限公司",
@@ -613,7 +613,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "中科软科技股份有限公司",
@@ -629,7 +629,7 @@
       "industry": "互联网",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "上海麦优食品有限公司",
@@ -645,7 +645,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "广西首控生物科技股份有限公司",
@@ -661,7 +661,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "南京瑞派未信息科技有限公司",
@@ -693,7 +693,7 @@
       "industry": "互联网",
       "type": "实习",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "广东广业云硫矿业有限公司",
@@ -709,7 +709,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "广东广业云硫矿业有限公司",
@@ -725,7 +725,7 @@
       "industry": "化工医药",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "广东广业云硫矿业有限公司",
@@ -741,7 +741,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "广东广业云硫矿业有限公司",
@@ -757,7 +757,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "广东广业云硫矿业有限公司",
@@ -773,7 +773,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "广东广业云硫矿业有限公司",
@@ -789,7 +789,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "北京神州软科信息技术有限责任公司",
@@ -805,7 +805,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "北京神州软科信息技术有限责任公司",
@@ -821,7 +821,23 @@
       "industry": "其他",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
+    },
+    {
+      "company": "北京神州软科信息技术有限责任公司",
+      "title": "AI 售前实施工程师 FDE",
+      "city": "北京",
+      "salary": "4-5K",
+      "degree": "专科及以上",
+      "date": "2026-12-31",
+      "deadline": "以原文为准",
+      "source": "24365国家大学生就业服务平台",
+      "url": "https://job.ncss.cn/student/jobs/NuHBxDaJ4HEBSncYUje5ec/detail.html",
+      "description": "民营企业 · 1-49人 · 专业不限",
+      "industry": "其他",
+      "type": "校招",
+      "nature": "其他",
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "江苏碧浪水科技有限公司",
@@ -1013,7 +1029,7 @@
       "industry": "制造业",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "深圳市点点星光体育文化有限公司",
@@ -1589,7 +1605,7 @@
       "industry": "金融",
       "type": "校招",
       "nature": "其他",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "山东柠檬生化有限公司",
@@ -13685,7 +13701,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "苏州药明康德新药开发有限公司",
@@ -14117,7 +14133,7 @@
       "industry": "教育",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "杭州图云机器人有限公司",
@@ -16533,7 +16549,7 @@
       "industry": "其他",
       "type": "校招",
       "nature": "国企/事业单位",
-      "discoveredAt": "2027-01-01"
+      "discoveredAt": "2027-01-02"
     },
     {
       "company": "福建高芬教育科技有限公司",
@@ -79926,22 +79942,6 @@
       "type": "校招",
       "nature": "其他",
       "discoveredAt": "2026-07-23"
-    },
-    {
-      "company": "广东奥普特科技股份有限公司",
-      "title": "业务助理",
-      "city": "广东",
-      "salary": "6-8K",
-      "degree": "不限",
-      "date": "2026-07-22",
-      "deadline": "以原文为准",
-      "source": "24365国家大学生就业服务平台",
-      "url": "https://job.ncss.cn/student/jobs/LhTrKYRCVGdq55Tc4nGUvd/detail.html",
-      "description": "股份制企业 · 1000-4999人",
-      "industry": "其他",
-      "type": "校招",
-      "nature": "其他",
-      "discoveredAt": "2026-07-23"
     }
   ],
   "sourceStatus": [
@@ -79949,21 +79949,21 @@
       "source": "24365国家大学生就业服务平台",
       "status": "updated",
       "count": 50,
-      "checkedAt": "2027-01-01 15:05",
+      "checkedAt": "2027-01-02 03:56",
       "reachable": true
     },
     {
       "source": "应届生求职网",
-      "status": "retained",
-      "count": 244,
-      "checkedAt": "2027-01-01 15:05",
+      "status": "updated",
+      "count": 4,
+      "checkedAt": "2027-01-02 03:56",
       "reachable": true
     },
     {
       "source": "中智招聘网",
       "status": "retained",
       "count": 6,
-      "checkedAt": "2027-01-01 15:05",
+      "checkedAt": "2027-01-02 03:56",
       "reachable": true
     }
   ]
